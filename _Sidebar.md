@@ -1,3 +1,4 @@
+- [[Eclipse]]
 - [[Home]]
  - [[Download|Download-Terasology]]
  - [[About|What-is-Terasology]]
